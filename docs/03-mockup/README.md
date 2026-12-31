@@ -70,8 +70,9 @@ pas un dessin d'intention.
 ## Écran 4 — Vue comptoir de Nadia (`#comptoir`)
 
 - [x] Pour chaque créneau : nombre total de commandes actives et détail
-  **par plat** (ex. « 12:00–12:15 : 14 poulet rôti, 11 pâtes, 12 tajine »
-  dans les données de démonstration) — c'est la préparation de Nadia.
+  **par plat** (« À préparer : 1 × Poulet rôti, frites, 1 × Pâtes sauce
+  tomate » sur le créneau 12:00–12:15 au chargement de la démo, seed
+  RF-1004/RF-1005) — c'est la préparation de Nadia.
 - [x] Par commande active : code `RF-####`, plat, bouton d'action selon
   le statut : « Marquer prête » (depuis En préparation), puis
   « Marquer retirée » (depuis Prête).
