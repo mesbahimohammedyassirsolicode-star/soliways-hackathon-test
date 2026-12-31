@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusLink — Événements du campus</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo">Campus<span>Link</span></div>
+    <input id="search" type="search" placeholder="Rechercher un événement, un lieu, un club…" aria-label="Recherche">
+    <div class="my-events">Mes inscriptions <span id="my-count" class="count">0</span></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Tous les événements du campus, au même endroit.</h1>
+      <p>Découvre les ateliers, conférences et activités de la semaine,
+         inscris-toi en un clic et reçois un rappel la veille.</p>
+    </section>
+
+    <nav id="filters" class="filters" aria-label="Filtres par catégorie"></nav>
+
+    <section id="grid" class="grid" aria-live="polite"></section>
+    <p id="empty" class="empty" hidden>Aucun événement ne correspond à ta recherche cette semaine.</p>
+  </main>
+
+  <footer>CampusLink — Équipe TEST REHEARSAL · Hackathon SOLIWAYS</footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
