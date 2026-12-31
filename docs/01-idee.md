@@ -68,9 +68,10 @@ de payer.
 À 11:30, elle doit décider combien de couverts préparer par plat.
 Aujourd'hui elle prépare « à l'aveugle » : trop de plats un jour, rupture
 le lendemain. Elle veut, pour chaque créneau, le **nombre exact de
-commandes par plat** (ex. créneau 12:00–12:15 : 14 poulet rôti, 11 pâtes,
-12 tajine) pour doser la préparation et réduire à la fois les ruptures et
-le gaspillage.
+commandes par plat** (dans la démo livrée : détail par plat des commandes
+application, ex. créneau 12:00–12:15 au chargement : 1 × poulet rôti,
+frites — `RF-1004`, et 1 × pâtes sauce tomate — `RF-1005`) pour doser la
+préparation et réduire à la fois les ruptures et le gaspillage.
 
 ## Solution (une phrase)
 
@@ -86,15 +87,15 @@ retrait (ex. `RF-1042`) à présenter au comptoir.
 
 - [x] **Menu du jour avec allergènes** (démo ≤ 20 s) : 9 plats en
   3 catégories (3 entrées, 3 plats, 3 desserts), prix en dirhams et
-  allergènes affichés sur chaque plat — ex. poulet rôti 28 DH (aucun
-  allergène), pâtes bolognaise 25 DH (gluten), tajine kefta-œufs 27 DH
-  (œuf), flan vanille (lactose, œuf).
+  allergènes affichés sur chaque plat — ex. poulet rôti, frites 28 DH
+  (aucun allergène), pâtes sauce tomate 22 DH (gluten), tajine kefta aux
+  œufs 26 DH (œuf), flan maison 6 DH (lait, œuf).
 - [x] **Choix du plat** (démo ≤ 15 s) : sélection d'un plat dans le menu,
   prix total affiché avant la commande.
 - [x] **Choix du créneau de retrait** (démo ≤ 20 s) : 5 créneaux de
   15 minutes de 11:30 à 12:45, capacité de 40 couverts par créneau, places
-  restantes affichées (seed : 22, 11, 3, 18, 31 restantes) ; un créneau
-  complet est désactivé.
+  restantes affichées (seed livré dans `src/app.js` : 8, 22, 3, 31, 19
+  restantes) ; un créneau complet est désactivé.
 - [x] **Commande avec code de retrait** (démo ≤ 15 s) : la commande
   génère un code unique au format `RF-####` et passe au statut
   « En préparation ».
@@ -103,12 +104,14 @@ retrait (ex. `RF-1042`) à présenter au comptoir.
   annulation possible tant que la commande est « En préparation », ce qui
   libère la place du créneau.
 - [x] **Vue comptoir (agent)** (démo ≤ 20 s) : pour chaque créneau, le
-  nombre de commandes par plat, avec boutons « Marquer prête » puis
-  « Marquer retirée » pour faire avancer le statut.
+  nombre de commandes application par plat, avec boutons « Marquer prête »
+  puis « Marquer retirée » pour faire avancer le statut.
 - [x] **Données de démonstration hors ligne** (démo ≤ 10 s) : 9 plats,
-  5 créneaux, 115 réservations seed (18 + 29 + 37 + 22 + 9) et bouton
-  « Réinitialiser la démo » pour repartir du seed devant le jury, sans
-  API externe.
+  5 créneaux, 8 commandes seed `RF-1001`…`RF-1008` (4 statuts) et
+  117 places comptées réservées par créneau (32 + 18 + 37 + 9 + 21 :
+  réservations comptoir hors application + commandes application actives)
+  et bouton « Réinitialiser la démo » pour repartir du seed devant le
+  jury, sans API externe.
 
 Critère de réussite de la démo (≤ 2 min) : (1) choisir un plat et un
 créneau non complet, (2) commander et obtenir un code `RF-####`,
@@ -155,6 +158,12 @@ voir passer à « Prête » côté étudiant.
   revendiqué aujourd'hui.
 - **Capacité par créneau** : 40 couverts / 15 minutes est une valeur de
   démonstration, à calibrer avec la cuisine réelle (effectif, cadence).
+- **Détail comptoir limité aux commandes application** : dans la démo, les
+  réservations « comptoir hors application » (ex. 35 sur le créneau
+  12:00–12:15) sont comptées globalement dans les places restantes, pas
+  détaillées par plat ; seul le détail par plat des commandes passées via
+  RestoFlash est exact. En pilote, toutes les commandes passeraient par
+  l'application.
 
 ## Checklist « Valider » — Task 1
 
