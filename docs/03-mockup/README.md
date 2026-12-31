@@ -87,9 +87,11 @@ pas un dessin d'intention.
 2. **0:20** — Elle choisit « Poulet rôti, frites — 28,00 DH ».
 3. **0:40** — Écran 2 : le créneau 12:00–12:15 affiche « plus que 3
    places » (37/40 déjà réservées dans la démo). Elle le choisit et
-   commande. Code `RF-1042` affiché, commandes en préparation.
-4. **1:00** — L'écran 2 passe à « Complet » sur ce créneau ; l'écran 4
-   (comptoir) montre +1 poulet rôti au détail 12:00–12:15.
+   commande. Code `RF-1009` affiché (prochain code après le seed
+   `RF-1001`…`RF-1008`), commande en préparation.
+4. **1:00** — L'écran 2 passe à « plus que 2 places » sur ce créneau ;
+   l'écran 4 (comptoir) montre +1 poulet rôti au détail 12:00–12:15
+   (2 × poulet au total avec le seed `RF-1004`).
 5. **1:20** — Nadia clique « Marquer prête » : l'écran 3 de Sara passe à
    « Prête » sans rechargement. Sara annule une deuxième commande de test
    pour montrer la place libérée.
