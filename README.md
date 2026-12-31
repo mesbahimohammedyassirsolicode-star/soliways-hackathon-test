@@ -31,7 +31,7 @@ Détail complet et personas dans [`docs/01-idee.md`](docs/01-idee.md).
 | 1. Idée | 08:00–09:30 | `docs/01-idee.md` | [x] Validé |
 | 2. Conception DB | 09:30–10:30 | `docs/02-conception-db.md` (+ `src/schema.sql`) | [x] Validé |
 | 3. Mockup | 10:30–12:00 | `docs/03-mockup/README.md` | [x] Validé |
-| 4. Présentation (7 slides) | 12:00–12:30 | `docs/04-presentation.md` | [x] Validé |
+| 4. Présentation (7 slides) | 12:00–12:30 | `docs/04-presentation.md` (+ export `docs/04-presentation.pdf`) | [x] Validé |
 | 5. Code | 13:30–16:30 | `src/` | [x] Validé |
 
 ## Démo

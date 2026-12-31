@@ -3,6 +3,8 @@
 Format : 7 slides, une idée par slide, chiffres de la démo uniquement
 (données seed de `src/app.js` et `src/schema.sql`, vérifiables dans le repo).
 Chaque slide indique l'écran à montrer ou le geste oral associé.
+Export PDF (7 pages, une slide par page) : `04-presentation.pdf` dans ce
+dossier, généré depuis ce fichier le jour J.
 
 ## Slide 1 — Le problème
 
